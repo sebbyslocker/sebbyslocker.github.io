@@ -63,7 +63,6 @@
   --locker-dark: #0E3B39;
   --honey: #F4B63F;
   --label: #FBF3DC;
-  --berry: #A63A57;
 
   --display: "Young Serif", "Young Serif Fallback", "Iowan Old Style", "Palatino Linotype", "Sitka Heading", Georgia, serif;
   --text: "Atkinson Hyperlegible Next", "Atkinson Fallback", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -160,16 +159,6 @@ p { max-width: var(--measure); }
 
 .intro { margin-top: 0.9rem; }
 
-.chip {
-  display: inline-block;
-  background: var(--honey);
-  color: var(--ink);
-  font-weight: 700;
-  padding: 0.35em 0.8em;
-  border-radius: 6px;
-  transform: rotate(-1deg);
-}
-
 .button {
   display: inline-block;
   font-weight: 700;
@@ -186,10 +175,9 @@ p { max-width: var(--measure); }
 .button:active { transform: translateY(4px); box-shadow: none; }
 .button--quiet { background: transparent; }
 
-/* Preview bar. Only present in the private preview build. */
 .preview-bar {
-  background: var(--berry);
-  color: var(--white);
+  background: var(--ink);
+  color: var(--paper);
   font-size: 0.9rem;
   text-align: center;
   padding: 0.45rem var(--pad);
@@ -267,7 +255,10 @@ p { max-width: var(--measure); }
 }
 .home .hero__title {
   font-size: clamp(3.2rem, 16.5vw, 7.2rem);
-  line-height: 0.92;
+  line-height: 1.04;
+}
+@media (min-width: 56rem) {
+  .home .hero__title { font-size: clamp(3.2rem, 9vw, 7.2rem); }
 }
 
 /* Lockers. The one bold element on the site. */
@@ -381,8 +372,8 @@ p { max-width: var(--measure); }
   to { transform: rotateY(-52deg); }
 }
 
-.hall--hero { --w: clamp(8.2rem, 36vw, 13.5rem); --label-size: clamp(1rem, 3.4vw, 1.3rem); }
-.hall--single { --w: clamp(9rem, 34vw, 13rem); --label-size: clamp(0.95rem, 3vw, 1.15rem); }
+.hall--hero { --w: min(clamp(8.2rem, 36vw, 13.5rem), 38vw); --label-size: clamp(1rem, 3.4vw, 1.3rem); }
+.hall--single { --w: min(clamp(9rem, 34vw, 13rem), 60vw); --label-size: clamp(0.95rem, 3vw, 1.15rem); }
 /* An open door is drawn taller than its locker. In one column, leave room above it so it never covers the text. */
 @media (max-width: 55.99rem) {
   .hall--single { padding-top: calc(var(--w) * 0.77 - 4.3rem); }
@@ -391,11 +382,14 @@ p { max-width: var(--measure); }
 /* Beside the text, two lockers have to fit the narrower column. */
 @media (min-width: 56rem) {
   .hall--hero { --w: clamp(8.2rem, 15vw, 13.5rem); --label-size: clamp(0.9rem, 1.45vw, 1.3rem); }
+  /* Beside the text an open door rises toward the header. Keep it clear of the menu. */
+  .hall--single { --w: clamp(9rem, 34vw, 13rem); padding-top: 3.5rem; }
 }
 
 /* Three doors: the way into each part of the site */
 .doors {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: clamp(1.6rem, 4vw, 2.5rem);
   margin-top: clamp(1.8rem, 4vw, 2.8rem);
 }
@@ -430,27 +424,18 @@ p { max-width: var(--measure); }
 @media (hover: none) {
   .door .locker__door { transform: rotateY(-24deg); }
 }
-@media (min-width: 46rem) {
-  .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 5.2rem; }
-  .door { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; }
-  .door .locker { --w: min(100%, 11.5rem); --label-size: 1rem; }
+@media (min-width: 64rem) {
+  .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* Storybook pages: the steps in the first video */
+/* Storybook pages: the steps planned for the first video */
 .pages {
   display: grid;
-  grid-auto-flow: column;
-  grid-auto-columns: minmax(14.5rem, 72%);
-  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14.5rem), 1fr));
+  gap: 0.8rem 1rem;
   margin-top: clamp(1.6rem, 4vw, 2.4rem);
-  margin-inline: calc(-1 * var(--pad));
-  padding: 0.2rem var(--pad) 1.1rem;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scroll-padding-inline: var(--pad);
 }
 .page {
-  scroll-snap-align: start;
   min-width: 0;
   background: var(--label);
   border-left: 0.5rem solid var(--honey);
@@ -472,14 +457,14 @@ p { max-width: var(--measure); }
   line-height: 1.15;
 }
 .page__sub { margin-top: 0.45rem; color: var(--muted); }
+@media (max-width: 33.99rem) {
+  .page { display: grid; grid-template-columns: 2.2rem minmax(0, 1fr); column-gap: 0.7rem; padding: 0.8rem 1rem 0.9rem; }
+  .page__no { grid-row: span 2; font-size: 2rem; }
+  .page__line { margin-top: 0.15rem; }
+  .page__sub { margin-top: 0.2rem; }
+}
 @media (min-width: 60rem) {
-  .pages {
-    grid-auto-flow: row;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    margin-inline: 0;
-    padding-inline: 0;
-    overflow: visible;
-  }
+  .pages { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* A notice taped to the locker wall */
@@ -609,6 +594,7 @@ p { max-width: var(--measure); }
 .q__ask::-webkit-details-marker { display: none; }
 .q__ask::after {
   content: "+";
+  content: "+" / "";
   position: absolute;
   right: 0.4rem;
   top: 50%;
@@ -617,7 +603,7 @@ p { max-width: var(--measure); }
   font-weight: 400;
   line-height: 1;
 }
-.q[open] > .q__ask::after { content: "\2212"; }
+.q[open] > .q__ask::after { content: "\2212"; content: "\2212" / ""; }
 .q__answer { padding: 0 0 1.2rem; }
 .q__answer > * + * { margin-top: 0.7rem; }
 
@@ -628,6 +614,7 @@ p { max-width: var(--measure); }
 /* Plans */
 .plans {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 2.6rem 1.5rem;
   margin-top: 3rem;
 }
@@ -676,7 +663,7 @@ p { max-width: var(--measure); }
 .pair__col > * + * { margin-top: 0.8rem; }
 
 /* Contact choices */
-.notes { display: grid; gap: 1rem; margin-top: 1.8rem; max-width: 40rem; }
+.notes { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; margin-top: 1.8rem; max-width: 40rem; }
 .note {
   display: block;
   background: var(--white);
@@ -717,7 +704,7 @@ p { max-width: var(--measure); }
 .site-footer a { color: var(--paper); }
 .site-footer a:hover { color: var(--honey); }
 .site-footer :focus-visible { outline-color: var(--honey); }
-.site-footer__grid { display: grid; gap: 2rem; }
+.site-footer__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2rem; }
 @media (min-width: 46rem) {
   .site-footer__grid { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1fr); }
 }
@@ -737,7 +724,6 @@ p { max-width: var(--measure); }
 .preview-bar { max-width: none; margin: 0; }
 .site-footer__list > li + li { margin-top: 0.3rem; }
 .band__head { max-width: 46rem; }
-.center-art { display: flex; justify-content: center; margin-top: 2.5rem; }
 
 /* Title on the left, list on the right, on wide screens */
 .split { display: grid; gap: 1.2rem 3rem; }
@@ -796,26 +782,47 @@ p { max-width: var(--measure); }
 }
 .story__more { margin-top: 0.3rem; font-size: 1.15rem; }
 .story__credit { margin-top: 1.2rem; color: var(--muted); font-size: 0.95rem; }
+.story__open { max-width: 44rem; padding: 0 0 1.1rem 3.6rem; }
+
+/* Long words and addresses may wrap when text is enlarged */
+a[href^="mailto:"] { overflow-wrap: anywhere; }
+h1, h2 { overflow-wrap: break-word; }
+
+/* Windows high contrast */
+@media (forced-colors: active) {
+  .site-nav__link { border-bottom-color: Canvas; }
+  .site-nav__link[aria-current="page"] { border-bottom-color: CanvasText; }
+  .locker__door, .locker__inside { border: 2px solid CanvasText; }
+}
 
 /* Print. Kept last so that it wins over the screen rules above. */
 @page { margin: 14mm; }
 @media print {
-  .site-nav, .hall, .locker, .button, .preview-bar, .skip, .no-print, .site-header, .site-footer, .prelaunch, .cta { display: none !important; }
+  .site-nav, .hall, .locker, .button, .preview-bar, .skip, .no-print, .site-header, .prelaunch, .cta { display: none !important; }
   .band--ink { display: none !important; }
-  body { font-size: 11pt; line-height: 1.35; }
+  body { font-size: 11pt; line-height: 1.35; background: #fff; color: #000; }
   .hero { padding: 0; }
+  .band { padding-block: 0.9rem; }
   .band--story { padding: 0; }
   .hero__grid { display: block; }
   .hero__text > * + * { margin-top: 0.5rem; }
   h1 { font-size: 24pt; }
+  .home .hero__title { font-size: 28pt; line-height: 1.05; }
   .lede { font-size: 11.5pt; max-width: none; }
-  .story { margin-top: 0.7rem; max-width: none; }
-  .story__step { padding: 0.5rem 0 0.5rem 2.6rem; break-inside: avoid; }
-  .story__step::before { font-size: 19pt; top: 0.45rem; color: #000; }
+  .callout { max-width: none; margin-top: 0.5rem; padding: 0.4rem 0.6rem; background: none; border: 1px solid #000; border-radius: 0; font-size: 10pt; }
+  .story { max-width: none; }
+  .story__open { max-width: none; margin-top: 0.7rem; padding: 0 0 0.4rem 2.6rem; }
+  .story__step { padding: 0.42rem 0 0.42rem 2.6rem; break-inside: avoid; }
+  .story__step::before { font-size: 19pt; top: 0.4rem; color: #000; }
   .story__line { font-size: 15pt; }
   .story__more { font-size: 12pt; margin-top: 0.05rem; }
-  .story__credit { margin-top: 0.6rem; font-size: 9pt; }
-  body { background: #fff; color: #000; }
+  .story__credit { margin-top: 0.6rem; font-size: 9pt; color: #000; }
+  .pages { display: block; margin: 0.6rem 0 0; }
+  .page { break-inside: avoid; background: none; border-left: 0; padding: 0.3rem 0; }
   .band--ink, .band--wall, .site-footer { background: #fff; color: #000; }
   .band--ink a, .site-footer a { color: #000; }
+  .site-footer { border-top: 1px solid #000; margin-top: 1rem; padding-block: 0.5rem 0; font-size: 9pt; }
+  .site-footer__col + .site-footer__col { display: none !important; }
+  main:has(.story) + .site-footer { display: none !important; }
+  .site-footer__legal { margin-top: 0.2rem; font-size: 9pt; }
 }

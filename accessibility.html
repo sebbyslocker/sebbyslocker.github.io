@@ -7,12 +7,11 @@
 <link rel="canonical" href="https://sebbyslocker.com/accessibility.html">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="How the Sebbys Locker website is built to work for everyone, and how to tell us if something does not work for you.">
-<meta name="theme-color" content="#1E6E6A">
+<meta name="theme-color" content="#F4B63F">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#F4B63F">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Sebbys Locker">
 <meta property="og:title" content="Accessibility. Sebbys Locker">
@@ -26,7 +25,7 @@
 <link rel="preload" href="young-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="atkinson-hyperlegible-next-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=202612240903">
+<link rel="stylesheet" href="site.css?v=202612241018">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -56,15 +55,16 @@
       <h2>How this site is built</h2>
       <ul>
         <li>Text and background colors are chosen to meet the contrast levels in WCAG 2.2 Level AA.</li>
-        <li>Every page works with a keyboard, and the item in focus is always outlined.</li>
+        <li>Pages are built to work with a keyboard, with a visible outline on the item in focus.</li>
         <li>Text can be enlarged, and pages reflow on small screens.</li>
-        <li>Nothing flashes. The one moving element, a locker door, stays still when your device asks for reduced motion.</li>
-        <li>Pages need no scripts, so they work in older browsers and with assistive technology.</li>
+        <li>Nothing flashes. The only things that move are locker doors, and buttons that shift a little under the pointer. They hold still when your device asks for reduced motion.</li>
+        <li>Pages need no scripts.</li>
         <li>The text typeface is Atkinson Hyperlegible Next, which was designed for readers with low vision.</li>
       </ul>
+      <p>This site has been checked with an automated tool and by keyboard in one browser. It has not been tested with screen readers by a person, and it has not had an independent audit.</p>
 
       <h2>The videos</h2>
-      <p>Our goal for the video player is WCAG 2.1 Level AA, including captions and keyboard control.</p>
+      <p>Our goal for the video player is WCAG 2.2 Level AA, including captions and keyboard control.</p>
 
       <h2>If something does not work for you</h2>
       <p>Write to <a href="mailto:admin@sebbyslocker.com">admin@sebbyslocker.com</a> and tell us what you were trying to do. We will work to fix it.</p>
@@ -79,12 +79,12 @@
     <div class="site-footer__grid">
       <div class="site-footer__col">
         <p class="site-footer__name">Sebbys Locker</p>
-        <p>Storybook videos that show young children what comes next. In development in New York City.</p>
+        <p>Planned storybook videos to show young children what comes next.</p>
         <p><a href="mailto:admin@sebbyslocker.com">admin@sebbyslocker.com</a></p>
       </div>
       <div class="site-footer__col">
         <p class="site-footer__head">Start here</p>
-        <ul class="site-footer__list">
+        <ul class="site-footer__list" role="list">
           <li><a href="story.html">The story</a></li>
           <li><a href="dental.html">Dental offices</a></li>
           <li><a href="therapy.html">Therapists and teachers</a></li>
@@ -93,7 +93,7 @@
       </div>
       <div class="site-footer__col">
         <p class="site-footer__head">The company</p>
-        <ul class="site-footer__list">
+        <ul class="site-footer__list" role="list">
           <li><a href="bears.html">The bears</a></li>
           <li><a href="plans.html">How plans will work</a></li>
           <li><a href="about.html">About</a></li>
