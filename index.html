@@ -2,166 +2,202 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Sebbys Locker</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Sebbys Locker is a small company in New York City developing two bear characters and short storybook videos for children to watch before a visit to the dentist.">
+<title>Sebbys Locker. Storybook videos that show children what comes next.</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="canonical" href="https://sebbyslocker.com/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Sebbys Locker">
-<meta property="og:title" content="Sebbys Locker">
-<meta property="og:description" content="Storybook videos that show young children what to expect at the dentist. In development.">
-<meta property="og:url" content="https://sebbyslocker.com/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='2' width='20' height='28' rx='4' fill='%231E6E6A'/%3E%3Crect x='10' y='7' width='12' height='2' rx='1' fill='%23F4F7F5'/%3E%3Crect x='10' y='11' width='12' height='2' rx='1' fill='%23F4F7F5'/%3E%3Crect x='20.5' y='16' width='2.5' height='7' rx='1.25' fill='%23F4B63F'/%3E%3C/svg%3E">
-<style>
-:root {
-  /* Layout: one reading column in a 46rem wrap. A pair of lockers sits beside the opening on wide screens and under it on a phone. */
-  --paper: #F4F7F5;
-  --ink: #142B2A;
-  --muted: #4F6462;
-  --locker: #1E6E6A;
-  --locker-light: #2F8A84;
-  --honey: #F4B63F;
-  --label: #FBF3DC;
-  --line: #D3DDD9;
-  --display: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Nunito", system-ui, sans-serif;
-  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  color-scheme: light;
-}
-*, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  background: var(--paper);
-  color: var(--ink);
-  font: 1.0625rem/1.6 var(--body);
-}
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
-.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
-a { color: var(--locker); text-underline-offset: 0.16em; }
-a:focus-visible { outline: 3px solid var(--honey); outline-offset: 3px; border-radius: 2px; }
-.skip { position: absolute; left: -999rem; top: 0.75rem; background: #fff; color: var(--ink); padding: 0.5rem 0.75rem; border-radius: 4px; }
-.skip:focus { left: 1rem; }
-
-.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.25rem; padding: 1.1rem 0; }
-.brand { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--ink); text-decoration: none; font: 700 1.2rem/1 var(--display); }
-.brand svg { width: 1.35rem; height: 1.9rem; flex: none; }
-.top nav { display: flex; gap: 1.25rem; }
-.top nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 0.25rem 0; border-bottom: 2px solid transparent; }
-.top nav a:hover { border-bottom-color: var(--honey); }
-
-.hero { display: grid; gap: 2rem; padding: 1.75rem 0 3rem; }
-.hero h1 { margin: 0 0 1rem; font: 700 clamp(1.9rem, 6.2vw, 2.7rem)/1.14 var(--display); letter-spacing: -0.01em; text-wrap: balance; }
-.hero .lede { margin: 0 0 1.4rem; font-size: 1.15rem; max-width: 34rem; }
-.status { display: inline-block; margin: 0; background: var(--honey); color: var(--ink); font-weight: 700; font-size: 0.98rem; padding: 0.4rem 0.8rem; border-radius: 3px; transform: rotate(-1deg); }
-.lockers { display: block; width: min(17rem, 78%); height: auto; margin: 0 auto; }
-.lockers text { font-family: var(--display); font-weight: 700; fill: var(--ink); }
-@media (min-width: 46rem) {
-  .hero { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; padding: 2.5rem 0 3.5rem; }
-  .lockers { width: 100%; max-width: 17rem; margin: 0 0 0 auto; }
-}
-
-main section + section { border-top: 1px solid var(--line); }
-.block { padding: 2.1rem 0; }
-.block h2 { margin: 0 0 0.6rem; font: 700 1.35rem/1.25 var(--display); }
-.block p { margin: 0 0 0.9rem; max-width: 38rem; text-wrap: pretty; }
-.hero .lede { text-wrap: pretty; }
-.block p:last-child { margin-bottom: 0; }
-.email { font-weight: 700; overflow-wrap: anywhere; }
-.small { color: var(--muted); font-size: 0.95rem; }
-
-.foot { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.9rem; }
-.foot p { margin: 0; }
-</style>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sebbys Locker is developing short storybook videos in which a bear named Sebby goes first, like a first visit to the dentist, so young children know what to expect. In development in New York City.">
+<meta name="theme-color" content="#1E6E6A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="site.css?v=202612240802">
 </head>
-<body>
+<body class="home">
 <a class="skip" href="#main">Skip to content</a>
-<div class="wrap">
-
-<header class="top">
-  <a class="brand" href="#top" aria-label="Sebbys Locker, top of page">
-    <svg viewBox="0 0 20 28" aria-hidden="true"><rect x="0" y="0" width="20" height="28" rx="4" fill="#1E6E6A"/><rect x="4" y="5" width="12" height="2" rx="1" fill="#F4F7F5"/><rect x="4" y="9" width="12" height="2" rx="1" fill="#F4F7F5"/><rect x="14.5" y="14" width="2.5" height="7" rx="1.25" fill="#F4B63F"/></svg>
-    Sebbys Locker
-  </a>
-  <nav aria-label="Sections">
-    <a href="#bears">The bears</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="brand" href="index.html"><svg class="brand__mark" viewBox="0 0 24 30" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="28" rx="4" fill="#1E6E6A"/><rect x="6.5" y="5" width="11" height="1.8" rx=".9" fill="#0E3B39"/><rect x="6.5" y="8.4" width="11" height="1.8" rx=".9" fill="#0E3B39"/><rect x="6.5" y="11.8" width="11" height="1.8" rx=".9" fill="#0E3B39"/><rect x="17.5" y="16" width="2.6" height="6" rx="1.3" fill="#F4B63F"/></svg><span>Sebbys Locker</span></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="dental.html">Dental offices</a></li>
+        <li><a class="site-nav__link" href="therapy.html">Therapists and teachers</a></li>
+        <li><a class="site-nav__link" href="families.html">Families</a></li>
+        <li><a class="site-nav__link" href="bears.html">The bears</a></li>
+        <li><a class="site-nav__link" href="plans.html">Plans</a></li>
+        <li><a class="site-nav__link" href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </div>
 </header>
-
 <main id="main">
 
-<section class="hero" id="top">
-  <div>
-    <h1>Storybook videos that show young children what to expect at the dentist.</h1>
-    <p class="lede">Sebbys Locker is a small company in New York City. We are developing two bear characters, Sebby and his best friend, and the first videos they will star in.</p>
-    <p class="status">In development. Nothing is for sale yet.</p>
+<section class="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <h1 class="hero__title">Sebby goes first.</h1>
+      <p class="lede">Sebbys Locker is developing short storybook videos for young children. In each one, a bear named Sebby tries something new, like a first visit to the dentist, and shows what will happen, one calm step at a time.</p>
+      <p><span class="chip">In development. Nothing is for sale yet.</span></p>
+      <p class="hero__actions"><a class="button" href="#doors">See who it is for</a> <a class="button button--quiet" href="contact.html">Write to us</a></p>
+    </div>
+    <div class="hall hall--hero" role="img" aria-label="Two lockers side by side. The name label on the first reads Sebby, and its door is opening. The label on the second reads Best friend.">
+      <span class="locker locker--peek"><span class="locker__inside"><span class="locker__glow"></span><svg class="locker__items" viewBox="0 0 100 180" aria-hidden="true" focusable="false">
+<rect x="0" y="62" width="100" height="3.5" fill="#082725"/>
+<rect x="54" y="29" width="11" height="33" rx="1.5" fill="#F4B63F"/><rect x="54" y="36" width="11" height="4" fill="#FBF3DC"/>
+<rect x="66.5" y="34" width="9" height="28" rx="1.5" fill="#FBF3DC"/>
+<rect x="78" y="32" width="9" height="30" rx="1.5" fill="#D9728A" transform="rotate(10 82 62)"/>
+<path d="M66 86c0-11 16-11 16 0" fill="none" stroke="#2A827C" stroke-width="4" stroke-linecap="round"/>
+<rect x="57" y="84" width="34" height="44" rx="10" fill="#2A827C"/><rect x="64" y="104" width="20" height="15" rx="4" fill="#FBF3DC"/>
+<path d="M74 140l2.4 5.2 5.7.7-4.2 3.9 1.1 5.6-5-2.8-5 2.8 1.1-5.6-4.2-3.9 5.7-.7z" fill="#F4B63F"/>
+</svg></span><span class="locker__door"><span class="locker__vents"></span><span class="locker__label">Sebby</span><span class="locker__handle"></span><svg class="locker__sticker" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2l2.9 6.3 6.9.8-5.1 4.7 1.4 6.8L12 17.2 5.9 20.6l1.4-6.8L2.2 9.1l6.9-.8z" fill="#F4B63F"/></svg></span></span>
+      <span class="locker locker--light"><span class="locker__inside"><span class="locker__glow"></span><svg class="locker__items" viewBox="0 0 100 180" aria-hidden="true" focusable="false">
+<rect x="0" y="62" width="100" height="3.5" fill="#082725"/>
+<path d="M64 76v9a6 6 0 0 0 12 0" fill="none" stroke="#FBF3DC" stroke-width="3" stroke-linecap="round"/>
+</svg></span><span class="locker__door"><span class="locker__vents"></span><span class="locker__label">Best friend</span><span class="locker__handle"></span><svg class="locker__sticker" viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 5C13 2 4 5 4 15c0 7 3 10 4.5 16C10 38 10.5 45 14 45s3.5-9 6-9 2.5 9 6 9 4-7 5.5-14C33 25 36 22 36 15 36 5 27 2 20 5z" fill="#FFFFFF"/></svg></span></span>
+    </div>
   </div>
-  <svg class="lockers" viewBox="0 0 300 262" role="img" aria-label="Two lockers side by side. The name label on the first reads Sebby. The label on the second reads Best friend.">
-    <rect x="8" y="246" width="284" height="8" rx="4" fill="#D3DDD9"/>
-    <rect x="18" y="12" width="126" height="234" rx="10" fill="#1E6E6A"/>
-    <rect x="27" y="21" width="108" height="216" rx="5" fill="none" stroke="#185A57" stroke-width="2"/>
-    <g fill="#134744">
-      <rect x="46" y="38" width="70" height="6" rx="3"/>
-      <rect x="46" y="50" width="70" height="6" rx="3"/>
-      <rect x="46" y="62" width="70" height="6" rx="3"/>
-    </g>
-    <g transform="rotate(-3 81 106)">
-      <rect x="38" y="90" width="86" height="32" rx="3" fill="#FBF3DC"/>
-      <text x="81" y="112.5" text-anchor="middle" font-size="18">Sebby</text>
-    </g>
-    <rect x="121" y="140" width="8" height="34" rx="4" fill="#F4B63F"/>
-    <polygon transform="translate(56 198) rotate(-8)" fill="#F4B63F" points="0,-13 3.17,-4.37 12.36,-4.02 5.14,1.67 7.64,10.52 0,5.4 -7.64,10.52 -5.14,1.67 -12.36,-4.02 -3.17,-4.37"/>
-    <rect x="156" y="12" width="126" height="234" rx="10" fill="#2F8A84"/>
-    <rect x="165" y="21" width="108" height="216" rx="5" fill="none" stroke="#277570" stroke-width="2"/>
-    <g fill="#1F605C">
-      <rect x="184" y="38" width="70" height="6" rx="3"/>
-      <rect x="184" y="50" width="70" height="6" rx="3"/>
-      <rect x="184" y="62" width="70" height="6" rx="3"/>
-    </g>
-    <g transform="rotate(2.5 219 106)">
-      <rect x="172" y="90" width="94" height="32" rx="3" fill="#FBF3DC"/>
-      <text x="219" y="111.5" text-anchor="middle" font-size="14.5">Best friend</text>
-    </g>
-    <rect x="259" y="140" width="8" height="34" rx="4" fill="#F4B63F"/>
-    <path transform="translate(196 196) rotate(7) scale(1.05)" fill="#F4F7F5" d="M0,-10 C-6,-14 -14,-10 -12,-1 C-11,4 -9,8 -8,12 C-7,15 -4,15 -3,11 C-2,8 -1,5 0,5 C1,5 2,8 3,11 C4,15 7,15 8,12 C9,8 11,4 12,-1 C14,-10 6,-14 0,-10 Z"/>
-  </svg>
 </section>
 
-<section class="block" id="work">
-  <h2>What we are working on</h2>
-  <p>Short storybook videos, starring two bears, for children to watch before a dental visit.</p>
-  <p>They are meant for pediatric dental offices to share with families ahead of an appointment and to play in the waiting room.</p>
-  <p>The videos are in development. When there is something to watch, it will be posted on this page.</p>
+<section class="band band--mint" id="doors">
+  <div class="wrap">
+    <h2>Which door is yours?</h2>
+    <div class="doors">
+      <a class="door" href="dental.html">
+        <span aria-hidden="true"><span class="locker"><span class="locker__inside"><span class="locker__glow"></span><svg class="locker__items" viewBox="0 0 100 180" aria-hidden="true" focusable="false">
+<rect x="0" y="62" width="100" height="3.5" fill="#082725"/>
+<path d="M56 43h24l-3 19H59z" fill="#FBF3DC"/>
+<rect x="66" y="14" width="5" height="40" rx="2.5" fill="#F4B63F" transform="rotate(9 68 46)"/>
+<rect x="62.5" y="10" width="12" height="9" rx="2.5" fill="#FFFFFF" transform="rotate(9 68 46)"/>
+<path d="M72 84c-7-3-16 0-16 10 0 7 3 10 4.5 16 1.500 7 2 14 5.500 14s3.500-9 6-9 2.500 9 6 9 4-7 5.500-14c1.500-6 4.500-9 4.500-16 0-10-9-13-16-10z" fill="#FFFFFF"/>
+<path d="M62 142l1.600 3.600 3.900.4-2.900 2.700.8 3.800-3.400-1.900-3.400 1.900.8-3.800-2.900-2.700 3.900-.4z" fill="#F4B63F"/>
+</svg></span><span class="locker__door"><span class="locker__vents"></span><span class="locker__label">Dental offices</span><span class="locker__handle"></span><svg class="locker__sticker" viewBox="0 0 40 48" aria-hidden="true" focusable="false"><path d="M20 5C13 2 4 5 4 15c0 7 3 10 4.5 16C10 38 10.5 45 14 45s3.5-9 6-9 2.5 9 6 9 4-7 5.5-14C33 25 36 22 36 15 36 5 27 2 20 5z" fill="#FFFFFF"/></svg></span></span></span>
+        <span class="door__body">
+          <span class="door__name">Dental offices</span>
+          <span class="door__text">A quiet loop for the waiting-room screen, and a short video to send families before the visit.</span>
+          <span class="door__go">For dental offices</span>
+        </span>
+      </a>
+      <a class="door" href="therapy.html">
+        <span aria-hidden="true"><span class="locker locker--light"><span class="locker__inside"><span class="locker__glow"></span><svg class="locker__items" viewBox="0 0 100 180" aria-hidden="true" focusable="false">
+<rect x="0" y="62" width="100" height="3.5" fill="#082725"/>
+<rect x="52" y="44" width="18" height="18" rx="3" fill="#F4B63F"/>
+<rect x="72" y="44" width="18" height="18" rx="3" fill="#FBF3DC"/>
+<rect x="62" y="25" width="18" height="18" rx="3" fill="#7FC8BE"/>
+<path d="M56 84h32a6 6 0 0 1 6 6v20a6 6 0 0 1-6 6H74l-8 9v-9H56a6 6 0 0 1-6-6V90a6 6 0 0 1 6-6z" fill="#FBF3DC"/>
+<circle cx="62" cy="100" r="3" fill="#1E6E6A"/><circle cx="72" cy="100" r="3" fill="#1E6E6A"/><circle cx="82" cy="100" r="3" fill="#1E6E6A"/>
+</svg></span><span class="locker__door"><span class="locker__vents"></span><span class="locker__label">Therapists and teachers</span><span class="locker__handle"></span><svg class="locker__sticker" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9" fill="#F4B63F"/><circle cx="12" cy="12" r="4" fill="#FBF3DC"/></svg></span></span></span>
+        <span class="door__body">
+          <span class="door__name">Therapists and teachers</span>
+          <span class="door__text">Short routines to watch together in a session or a classroom, with nothing to sign in to.</span>
+          <span class="door__go">For therapists and teachers</span>
+        </span>
+      </a>
+      <a class="door" href="families.html">
+        <span aria-hidden="true"><span class="locker locker--deep"><span class="locker__inside"><span class="locker__glow"></span><svg class="locker__items" viewBox="0 0 100 180" aria-hidden="true" focusable="false">
+<rect x="0" y="62" width="100" height="3.5" fill="#082725"/>
+<path d="M80 22a17 17 0 1 0 13 28 14 14 0 0 1-13-28z" fill="#F4B63F"/>
+<path d="M50 92c8-5 16-5 22 0v32c-6-5-14-5-22 0z" fill="#FBF3DC"/><path d="M94 92c-8-5-16-5-22 0v32c6-5 14-5 22 0z" fill="#FFFFFF"/>
+<path d="M72 158c-9-6.500-13-11-13-15.500a6.500 6.500 0 0 1 13-2.800 6.500 6.500 0 0 1 13 2.800c0 4.500-4 9-13 15.500z" fill="#D9728A"/>
+</svg></span><span class="locker__door"><span class="locker__vents"></span><span class="locker__label">Families</span><span class="locker__handle"></span><svg class="locker__sticker" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21C5 16 2 12.5 2 8.8A5.3 5.3 0 0 1 12 6.4 5.3 5.3 0 0 1 22 8.8C22 12.5 19 16 12 21z" fill="#FBF3DC"/></svg></span></span></span>
+        <span class="door__body">
+          <span class="door__name">Families</span>
+          <span class="door__text">The same videos at home, the night before. No ads and no tracking.</span>
+          <span class="door__go">For families</span>
+        </span>
+      </a>
+    </div>
+  </div>
 </section>
 
-<section class="block" id="bears">
-  <h2>The bears</h2>
-  <p>Sebby is a bear. His best friend is a bear too.</p>
-  <p>Their pictures will be posted here when the character designs are finished.</p>
+<section class="band">
+  <div class="wrap">
+    <div class="band__head">
+      <h2>One step at a time</h2>
+      <p class="intro">The first video follows Sebby through a first dental visit. These are the steps we are writing. Before a child sees any of it, we will ask a pediatric dentist to check every line.</p>
+    </div>
+    <ol class="pages" aria-label="The steps in the first video">
+      <li class="page"><span class="page__no" aria-hidden="true">1</span><h3 class="page__line">Climb up and get comfy.</h3><p class="page__sub">Wiggle, wiggle, still.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">2</span><h3 class="page__line">A bright light.</h3><p class="page__sub">It helps the grown-ups see.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">3</span><h3 class="page__line">A mask and gloves.</h3><p class="page__sub">There is a smile under there.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">4</span><h3 class="page__line">Open wide, like a sleepy bear.</h3><p class="page__sub">Aaaah.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">5</span><h3 class="page__line">One slow breath together.</h3><p class="page__sub">In through the nose, and out, nice and slow.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">6</span><h3 class="page__line">A paw in the air means pause.</h3><p class="page__sub">Sebby can ask for a break. So can you.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">7</span><h3 class="page__line">Any question is a good one.</h3><p class="page__sub">Just ask.</p></li>
+      <li class="page"><span class="page__no" aria-hidden="true">8</span><h3 class="page__line">All done.</h3><p class="page__sub">One step at a time. You can too.</p></li>
+    </ol>
+  </div>
 </section>
 
-<section class="block" id="contact">
-  <h2>Contact</h2>
-  <p>Questions are welcome, from dental offices and from parents.</p>
-  <p>Email <a class="email" href="mailto:admin@sebbyslocker.com">admin@sebbyslocker.com</a></p>
+<section class="band band--wall">
+  <div class="wrap">
+    <div class="notice">
+      <h2>The rules on our door</h2>
+      <ul class="rules">
+        <li class="rules__item"><span class="rules__name">No ads.</span> Not in the videos, and not on this site.</li>
+        <li class="rules__item"><span class="rules__name">No tracking.</span> No cookies, no pixels, no analytics. This site already works that way, and the video player will too.</li>
+        <li class="rules__item"><span class="rules__name">Nothing about a child.</span> No names, no logins, no patient or student information. If we never collect it, we can never lose it.</li>
+        <li class="rules__item"><span class="rules__name">Stories, not medicine.</span> The videos make no medical or dental claims. Your dentist, your therapist, and you know the child.</li>
+        <li class="rules__item"><span class="rules__name">Calm on purpose.</span> Slow pacing, soft voices, nothing that flashes.</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
-<section class="block" id="company">
-  <h2>The company</h2>
-  <p>Sebbys Locker, LLC is a Delaware limited liability company formed in 2024 and based in New York City.</p>
+<section class="band">
+  <div class="wrap split">
+    <div>
+      <h2>Where things stand</h2>
+      <p class="intro">A short, honest list. We update it as each step is finished.</p>
+    </div>
+    <ol class="stand">
+      <li class="stand__item stand__item--done"><span class="stand__when">March 2024 <span class="vh">(done)</span></span> The company was formed.</li>
+      <li class="stand__item stand__item--done"><span class="stand__when">December 2026 <span class="vh">(done)</span></span> This website went up.</li>
+      <li class="stand__item"><span class="stand__when">Next <span class="vh">(not done yet)</span></span> A children's illustrator draws Sebby and his best friend.</li>
+      <li class="stand__item"><span class="stand__when">Then <span class="vh">(not done yet)</span></span> The first video: Sebby's first visit to the dentist.</li>
+      <li class="stand__item"><span class="stand__when">Then <span class="vh">(not done yet)</span></span> The first dental offices try it and tell us what to fix.</li>
+      <li class="stand__item"><span class="stand__when">Later <span class="vh">(not done yet)</span></span> Routines for therapists and teachers, and a way for families to watch at home.</li>
+    </ol>
+  </div>
 </section>
 
-<section class="block" id="privacy">
-  <h2>Privacy</h2>
-  <p class="small">This site has no cookies, no analytics, no ads, and no forms. It loads nothing from other companies. Our web host keeps standard server logs, such as visitor IP addresses, to run and protect the service. If you email us, we use your message only to reply to you. This site is written for adults, and we do not knowingly collect information from children.</p>
+<section class="band band--ink">
+  <div class="wrap cta">
+    <h2>Want to hear when the first video is ready?</h2>
+    <p>Write to us and say whether you are a dental office, a therapist, a teacher, or a parent. We will write back when there is something to watch.</p>
+    <p class="cta__address">admin@sebbyslocker.com</p>
+    <p><a class="button" href="mailto:admin@sebbyslocker.com?subject=Tell%20me%20when%20the%20first%20video%20is%20ready">Write to us</a></p>
+  </div>
 </section>
 
 </main>
-
-<footer class="foot">
-  <p>&copy; 2026 Sebbys Locker, LLC</p>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__grid">
+      <div class="site-footer__col">
+        <p class="site-footer__name">Sebbys Locker</p>
+        <p>Storybook videos that show young children what comes next. In development in New York City.</p>
+        <p><a href="mailto:admin@sebbyslocker.com">admin@sebbyslocker.com</a></p>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__head">Who it is for</p>
+        <ul class="site-footer__list">
+          <li><a href="dental.html">Dental offices</a></li>
+          <li><a href="therapy.html">Therapists and teachers</a></li>
+          <li><a href="families.html">Families</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__col">
+        <p class="site-footer__head">The company</p>
+        <ul class="site-footer__list">
+          <li><a href="bears.html">The bears</a></li>
+          <li><a href="plans.html">Plans</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Write to us</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="accessibility.html">Accessibility</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="site-footer__legal">© 2026 SEBBYS LOCKER, LLC</p>
+  </div>
 </footer>
-
-</div>
 </body>
 </html>
