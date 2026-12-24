@@ -381,8 +381,17 @@ p { max-width: var(--measure); }
   to { transform: rotateY(-52deg); }
 }
 
-.hall--hero .locker { --w: clamp(8.2rem, 36vw, 13.5rem); --label-size: clamp(1rem, 3.4vw, 1.3rem); }
-.hall--single .locker { --w: clamp(9rem, 34vw, 13rem); --label-size: clamp(0.95rem, 3vw, 1.15rem); }
+.hall--hero { --w: clamp(8.2rem, 36vw, 13.5rem); --label-size: clamp(1rem, 3.4vw, 1.3rem); }
+.hall--single { --w: clamp(9rem, 34vw, 13rem); --label-size: clamp(0.95rem, 3vw, 1.15rem); }
+/* An open door is drawn taller than its locker. In one column, leave room above it so it never covers the text. */
+@media (max-width: 55.99rem) {
+  .hall--single { padding-top: calc(var(--w) * 0.77 - 4.3rem); }
+  .hall--peek { padding-top: calc(var(--w) * 0.66 - 3.5rem); }
+}
+/* Beside the text, two lockers have to fit the narrower column. */
+@media (min-width: 56rem) {
+  .hall--hero { --w: clamp(8.2rem, 15vw, 13.5rem); --label-size: clamp(0.9rem, 1.45vw, 1.3rem); }
+}
 
 /* Three doors: the way into each part of the site */
 .doors {
@@ -422,7 +431,7 @@ p { max-width: var(--measure); }
   .door .locker__door { transform: rotateY(-24deg); }
 }
 @media (min-width: 46rem) {
-  .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .doors { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 5.2rem; }
   .door { grid-template-columns: minmax(0, 1fr); align-items: start; align-content: start; }
   .door .locker { --w: min(100%, 11.5rem); --label-size: 1rem; }
 }
