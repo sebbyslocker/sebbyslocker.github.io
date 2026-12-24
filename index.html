@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sebbys Locker</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Sebbys Locker is a small company in New York City developing two bear characters and short storybook videos for children to watch before a visit to the dentist.">
+<link rel="canonical" href="https://sebbyslocker.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Sebbys Locker">
+<meta property="og:title" content="Sebbys Locker">
+<meta property="og:description" content="Storybook videos that show young children what to expect at the dentist. In development.">
+<meta property="og:url" content="https://sebbyslocker.com/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='6' y='2' width='20' height='28' rx='4' fill='%231E6E6A'/%3E%3Crect x='10' y='7' width='12' height='2' rx='1' fill='%23F4F7F5'/%3E%3Crect x='10' y='11' width='12' height='2' rx='1' fill='%23F4F7F5'/%3E%3Crect x='20.5' y='16' width='2.5' height='7' rx='1.25' fill='%23F4B63F'/%3E%3C/svg%3E">
+<style>
+:root {
+  /* Layout: one reading column in a 46rem wrap. A pair of lockers sits beside the opening on wide screens and under it on a phone. */
+  --paper: #F4F7F5;
+  --ink: #142B2A;
+  --muted: #4F6462;
+  --locker: #1E6E6A;
+  --locker-light: #2F8A84;
+  --honey: #F4B63F;
+  --label: #FBF3DC;
+  --line: #D3DDD9;
+  --display: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Nunito", system-ui, sans-serif;
+  --body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 1.0625rem/1.6 var(--body);
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--locker); text-underline-offset: 0.16em; }
+a:focus-visible { outline: 3px solid var(--honey); outline-offset: 3px; border-radius: 2px; }
+.skip { position: absolute; left: -999rem; top: 0.75rem; background: #fff; color: var(--ink); padding: 0.5rem 0.75rem; border-radius: 4px; }
+.skip:focus { left: 1rem; }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.5rem 1.25rem; padding: 1.1rem 0; }
+.brand { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--ink); text-decoration: none; font: 700 1.2rem/1 var(--display); }
+.brand svg { width: 1.35rem; height: 1.9rem; flex: none; }
+.top nav { display: flex; gap: 1.25rem; }
+.top nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: 0.95rem; padding: 0.25rem 0; border-bottom: 2px solid transparent; }
+.top nav a:hover { border-bottom-color: var(--honey); }
+
+.hero { display: grid; gap: 2rem; padding: 1.75rem 0 3rem; }
+.hero h1 { margin: 0 0 1rem; font: 700 clamp(1.9rem, 6.2vw, 2.7rem)/1.14 var(--display); letter-spacing: -0.01em; text-wrap: balance; }
+.hero .lede { margin: 0 0 1.4rem; font-size: 1.15rem; max-width: 34rem; }
+.status { display: inline-block; margin: 0; background: var(--honey); color: var(--ink); font-weight: 700; font-size: 0.98rem; padding: 0.4rem 0.8rem; border-radius: 3px; transform: rotate(-1deg); }
+.lockers { display: block; width: min(17rem, 78%); height: auto; margin: 0 auto; }
+.lockers text { font-family: var(--display); font-weight: 700; fill: var(--ink); }
+@media (min-width: 46rem) {
+  .hero { grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); align-items: center; padding: 2.5rem 0 3.5rem; }
+  .lockers { width: 100%; max-width: 17rem; margin: 0 0 0 auto; }
+}
+
+main section + section { border-top: 1px solid var(--line); }
+.block { padding: 2.1rem 0; }
+.block h2 { margin: 0 0 0.6rem; font: 700 1.35rem/1.25 var(--display); }
+.block p { margin: 0 0 0.9rem; max-width: 38rem; text-wrap: pretty; }
+.hero .lede { text-wrap: pretty; }
+.block p:last-child { margin-bottom: 0; }
+.email { font-weight: 700; overflow-wrap: anywhere; }
+.small { color: var(--muted); font-size: 0.95rem; }
+
+.foot { border-top: 1px solid var(--line); padding: 1.5rem 0 3rem; color: var(--muted); font-size: 0.9rem; }
+.foot p { margin: 0; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="#top" aria-label="Sebbys Locker, top of page">
+    <svg viewBox="0 0 20 28" aria-hidden="true"><rect x="0" y="0" width="20" height="28" rx="4" fill="#1E6E6A"/><rect x="4" y="5" width="12" height="2" rx="1" fill="#F4F7F5"/><rect x="4" y="9" width="12" height="2" rx="1" fill="#F4F7F5"/><rect x="14.5" y="14" width="2.5" height="7" rx="1.25" fill="#F4B63F"/></svg>
+    Sebbys Locker
+  </a>
+  <nav aria-label="Sections">
+    <a href="#bears">The bears</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div>
+    <h1>Storybook videos that show young children what to expect at the dentist.</h1>
+    <p class="lede">Sebbys Locker is a small company in New York City. We are developing two bear characters, Sebby and his best friend, and the first videos they will star in.</p>
+    <p class="status">In development. Nothing is for sale yet.</p>
+  </div>
+  <svg class="lockers" viewBox="0 0 300 262" role="img" aria-label="Two lockers side by side. The name label on the first reads Sebby. The label on the second reads Best friend.">
+    <rect x="8" y="246" width="284" height="8" rx="4" fill="#D3DDD9"/>
+    <rect x="18" y="12" width="126" height="234" rx="10" fill="#1E6E6A"/>
+    <rect x="27" y="21" width="108" height="216" rx="5" fill="none" stroke="#185A57" stroke-width="2"/>
+    <g fill="#134744">
+      <rect x="46" y="38" width="70" height="6" rx="3"/>
+      <rect x="46" y="50" width="70" height="6" rx="3"/>
+      <rect x="46" y="62" width="70" height="6" rx="3"/>
+    </g>
+    <g transform="rotate(-3 81 106)">
+      <rect x="38" y="90" width="86" height="32" rx="3" fill="#FBF3DC"/>
+      <text x="81" y="112.5" text-anchor="middle" font-size="18">Sebby</text>
+    </g>
+    <rect x="121" y="140" width="8" height="34" rx="4" fill="#F4B63F"/>
+    <polygon transform="translate(56 198) rotate(-8)" fill="#F4B63F" points="0,-13 3.17,-4.37 12.36,-4.02 5.14,1.67 7.64,10.52 0,5.4 -7.64,10.52 -5.14,1.67 -12.36,-4.02 -3.17,-4.37"/>
+    <rect x="156" y="12" width="126" height="234" rx="10" fill="#2F8A84"/>
+    <rect x="165" y="21" width="108" height="216" rx="5" fill="none" stroke="#277570" stroke-width="2"/>
+    <g fill="#1F605C">
+      <rect x="184" y="38" width="70" height="6" rx="3"/>
+      <rect x="184" y="50" width="70" height="6" rx="3"/>
+      <rect x="184" y="62" width="70" height="6" rx="3"/>
+    </g>
+    <g transform="rotate(2.5 219 106)">
+      <rect x="172" y="90" width="94" height="32" rx="3" fill="#FBF3DC"/>
+      <text x="219" y="111.5" text-anchor="middle" font-size="14.5">Best friend</text>
+    </g>
+    <rect x="259" y="140" width="8" height="34" rx="4" fill="#F4B63F"/>
+    <path transform="translate(196 196) rotate(7) scale(1.05)" fill="#F4F7F5" d="M0,-10 C-6,-14 -14,-10 -12,-1 C-11,4 -9,8 -8,12 C-7,15 -4,15 -3,11 C-2,8 -1,5 0,5 C1,5 2,8 3,11 C4,15 7,15 8,12 C9,8 11,4 12,-1 C14,-10 6,-14 0,-10 Z"/>
+  </svg>
+</section>
+
+<section class="block" id="work">
+  <h2>What we are working on</h2>
+  <p>Short storybook videos, starring two bears, for children to watch before a dental visit.</p>
+  <p>They are meant for pediatric dental offices to share with families ahead of an appointment and to play in the waiting room.</p>
+  <p>The videos are in development. When there is something to watch, it will be posted on this page.</p>
+</section>
+
+<section class="block" id="bears">
+  <h2>The bears</h2>
+  <p>Sebby is a bear. His best friend is a bear too.</p>
+  <p>Their pictures will be posted here when the character designs are finished.</p>
+</section>
+
+<section class="block" id="contact">
+  <h2>Contact</h2>
+  <p>Questions are welcome, from dental offices and from parents.</p>
+  <p>Email <a class="email" href="mailto:admin@sebbyslocker.com">admin@sebbyslocker.com</a></p>
+</section>
+
+<section class="block" id="company">
+  <h2>The company</h2>
+  <p>Sebbys Locker, LLC is a Delaware limited liability company formed in 2024 and based in New York City.</p>
+</section>
+
+<section class="block" id="privacy">
+  <h2>Privacy</h2>
+  <p class="small">This site has no cookies, no analytics, no ads, and no forms. It loads nothing from other companies. Our web host keeps standard server logs, such as visitor IP addresses, to run and protect the service. If you email us, we use your message only to reply to you. This site is written for adults, and we do not knowingly collect information from children.</p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <p>&copy; 2026 Sebbys Locker, LLC</p>
+</footer>
+
+</div>
+</body>
+</html>
