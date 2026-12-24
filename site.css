@@ -787,6 +787,7 @@ p { max-width: var(--measure); }
 }
 .story__more { margin-top: 0.3rem; font-size: 1.15rem; }
 .story__credit { margin-top: 1.2rem; color: var(--muted); font-size: 0.95rem; }
+.story__credit + p { margin-top: 0.9rem; }
 .story__open { max-width: 44rem; padding: 0 0 1.1rem 3.6rem; }
 
 /* Long words and addresses may wrap when text is enlarged */
@@ -798,11 +799,13 @@ h1, h2 { overflow-wrap: break-word; }
   .site-nav__link { border-bottom-color: Canvas; }
   .site-nav__link[aria-current="page"] { border-bottom-color: CanvasText; }
   .locker__door, .locker__inside { border: 2px solid CanvasText; }
+  .stand__item--done::before { forced-color-adjust: none; background: CanvasText; border-color: CanvasText; }
 }
 
 /* Print. Kept last so that it wins over the screen rules above. */
 @page { margin: 14mm; }
 @media print {
+  .row, .q, .plan, .stand__item { break-inside: avoid; }
   .site-nav, .hall, .locker, .button, .preview-bar, .skip, .no-print, .site-header, .prelaunch, .cta { display: none !important; }
   .band--ink { display: none !important; }
   body { font-size: 11pt; line-height: 1.35; background: #fff; color: #000; }
