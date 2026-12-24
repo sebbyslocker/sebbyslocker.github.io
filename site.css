@@ -562,6 +562,19 @@ p { max-width: var(--measure); }
 }
 .row__body > * + * { margin-top: 0.8rem; }
 
+/* One short animation, shown inside a row. It plays only when asked to. */
+.clip { max-width: 34rem; }
+.clip__video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  border: 2px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+}
+.clip figcaption { margin-top: 0.6rem; font-size: 0.95rem; color: var(--muted); }
+
 .ticks > li {
   position: relative;
   padding-left: 1.8rem;
@@ -805,6 +818,7 @@ h1, h2 { overflow-wrap: break-word; }
 /* Print. Kept last so that it wins over the screen rules above. */
 @page { margin: 14mm; }
 @media print {
+  .clip__video { display: none; }
   .row, .q, .plan, .stand__item { break-inside: avoid; }
   .site-nav, .hall, .locker, .button, .preview-bar, .skip, .no-print, .site-header, .prelaunch, .cta { display: none !important; }
   .band--ink { display: none !important; }
