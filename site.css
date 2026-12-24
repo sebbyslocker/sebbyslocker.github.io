@@ -694,12 +694,6 @@ p { max-width: var(--measure); }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-@media print {
-  .site-nav, .hall, .locker, .button, .preview-bar, .skip { display: none !important; }
-  body { background: #fff; color: #000; }
-  .band--ink, .band--wall, .site-footer { background: #fff; color: #000; }
-  .band--ink a, .site-footer a { color: #000; }
-}
 
 /* Small additions */
 .locker { display: block; }
@@ -713,4 +707,71 @@ p { max-width: var(--measure); }
 @media (min-width: 56rem) {
   .split { grid-template-columns: minmax(0, 21rem) minmax(0, 1fr); align-items: start; }
   .split .stand { margin-top: 0.6rem; }
+}
+
+/* Site-wide notice */
+.prelaunch {
+  max-width: none;
+  margin: 0;
+  background: var(--honey);
+  color: var(--ink);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+  padding: 0.4rem var(--pad);
+}
+
+.hero__sub {
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 3.4vw, 1.9rem);
+  line-height: 1.2;
+  max-width: 24em;
+}
+
+/* The read-aloud story */
+.story { counter-reset: step; margin-top: 2rem; max-width: 44rem; }
+.story__step {
+  counter-increment: step;
+  position: relative;
+  padding: 1.1rem 0 1.1rem 3.6rem;
+  border-top: 1px solid var(--line);
+}
+.story__step:last-child { border-bottom: 1px solid var(--line); }
+.story__step::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 0.95rem;
+  font-family: var(--display);
+  font-size: 2.2rem;
+  line-height: 1;
+  color: var(--locker);
+}
+.story__line {
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 3.2vw, 1.7rem);
+  line-height: 1.2;
+}
+.story__more { margin-top: 0.3rem; font-size: 1.15rem; }
+.story__credit { margin-top: 1.2rem; color: var(--muted); font-size: 0.95rem; }
+
+/* Print. Kept last so that it wins over the screen rules above. */
+@page { margin: 14mm; }
+@media print {
+  .site-nav, .hall, .locker, .button, .preview-bar, .skip, .no-print, .site-header, .site-footer, .prelaunch, .cta { display: none !important; }
+  .band--ink { display: none !important; }
+  body { font-size: 11pt; line-height: 1.35; }
+  .hero { padding: 0; }
+  .hero__text > * + * { margin-top: 0.5rem; }
+  h1 { font-size: 24pt; }
+  .lede { font-size: 11.5pt; max-width: none; }
+  .story { margin-top: 0.7rem; max-width: none; }
+  .story__step { padding: 0.5rem 0 0.5rem 2.6rem; break-inside: avoid; }
+  .story__step::before { font-size: 19pt; top: 0.45rem; color: #000; }
+  .story__line { font-size: 15pt; }
+  .story__more { font-size: 12pt; margin-top: 0.05rem; }
+  .story__credit { margin-top: 0.6rem; font-size: 9pt; }
+  body { background: #fff; color: #000; }
+  .band--ink, .band--wall, .site-footer { background: #fff; color: #000; }
+  .band--ink a, .site-footer a { color: #000; }
 }
