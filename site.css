@@ -716,6 +716,11 @@ p { max-width: var(--measure); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
+  .button:hover, .button:active, .note:hover { transform: none; }
+  .door:hover .locker__door, .door:focus-visible .locker__door { transform: rotateY(-13deg); }
+}
+@media (prefers-reduced-motion: reduce) and (hover: none) {
+  .door:hover .locker__door, .door:focus-visible .locker__door { transform: rotateY(-24deg); }
 }
 
 
